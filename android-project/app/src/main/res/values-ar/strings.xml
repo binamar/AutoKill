@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoKill</string>
+    <string name="accessibility_service_label">مجمّد التطبيقات AutoKill</string>
+    <string name="accessibility_service_description">يقوم بأتمتة الضغط على إيقاف إجباري وتأكيد الحوار داخل إعدادات معلومات التطبيق للتطبيقات التي تختارها فقط.</string>
+</resources>

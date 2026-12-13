@@ -1,0 +1,6 @@
+{
+  "name": "AutoKill — Android App Freezer Studio",
+  "description": "Complete Kotlin and Jetpack Compose Android application with Accessibility Service automation for force-stopping background apps, featuring an interactive simulator and downloadable Android Studio source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
